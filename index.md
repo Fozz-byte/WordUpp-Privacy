@@ -1,4 +1,4 @@
- WordUpp Privacy Policy
+# WordUpp Privacy Policy
 
 *Last updated: 29 November 2026*
 
@@ -6,7 +6,7 @@
 
 ## Who we are
 
-WordUpp is made by Simon Foster ("we", "us"). WordUpp helps adults with mild dementia or aphasia express their needs and take part in conversations. It is not a medical device and does not diagnose, monitor or treat any condition.
+WordUpp (listed on the App Store as "WordUpp: Talk & Remember") is made by Simon Foster ("we", "us"). WordUpp helps adults with mild dementia or aphasia express their needs and take part in conversations. It is not a medical device and does not diagnose, monitor or treat any condition.
 
 ## What the app stores, and where
 
@@ -74,4 +74,4 @@ If we change how WordUpp handles information, we will update this page and the d
 
 ## Contact
 
-Questions about this policy or your privacy: simonfos74@gmail.com
+Questions about this policy or your privacy: [simonfos74@gmail.com](mailto:simonfos74@gmail.com)
