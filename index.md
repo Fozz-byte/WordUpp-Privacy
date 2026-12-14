@@ -74,4 +74,4 @@ If we change how WordUpp handles information, we will update this page and the d
 
 ## Contact
 
-Questions about this policy or your privacy: [simonfos74@gmail.com](mailto:simonfos74@gmail.com)
+Questions about this policy or your privacy: [simoncfoster.dev@gmail.com](mailto:simoncfoster.dev@gmail.com)
